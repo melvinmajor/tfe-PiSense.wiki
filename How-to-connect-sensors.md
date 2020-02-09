@@ -9,12 +9,12 @@ Like that, the diagram will correspond to your GPIO port.
 
 ### BMP280
 
-![Pinout diagram for BMP280 sensor](https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bmp280.png)
+<img src="https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bmp280.png" alt="Pinout diagram for BMP280 sensor" width="500px" style="display: block; margin: 0 auto;">
 
 ### BME280
 
-![Pinout diagram for BME280 sensor](https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bme280.png)
+<img src="https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bme280.png" alt="Pinout diagram for BME280 sensor" width="500px" style="display: block; margin: 0 auto;">
 
 ### BME680
 
-![Pinout diagram for BME680 sensor](https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bme680.png)
+<img src="https://github.com/melvinmajor/tfe-PiSense/blob/master/sensors/pinout-diagram-for-bme680.png" alt="Pinout diagram for BME680 sensor" width="500px" style="display: block; margin: 0 auto;">
