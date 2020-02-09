@@ -1,5 +1,3 @@
-> # PiSense
-
 ## How to connect sensors
 
 If for any reason you need to connect one of the sensors, here you will find a diagram to help you find out how to process it.
