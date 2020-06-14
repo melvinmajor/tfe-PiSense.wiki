@@ -1,5 +1,3 @@
-# Bibliography
-
 ## _**IoT/Raspberry Pi part:**_
 
 * _Raspberry Pi 4 GPIO Pinout_, by Eduardo Pecina, <https://maker.pro/raspberry-pi/tutorial/raspberry-pi-4-gpio-pinout>
