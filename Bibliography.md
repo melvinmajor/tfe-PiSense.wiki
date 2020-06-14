@@ -1,4 +1,4 @@
-## _**IoT/Raspberry Pi part:**_
+## IoT/Raspberry Pi part
 
 * _Raspberry Pi 4 GPIO Pinout_, by Eduardo Pecina, <https://maker.pro/raspberry-pi/tutorial/raspberry-pi-4-gpio-pinout>
 * _Adafruit BME280 Humidity + Barometric Pressure + Temperature Sensor Breakout_, <https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout>
@@ -19,7 +19,7 @@
 * _Long term battery source_, Raspberry Pi Forums, <https://www.raspberrypi.org/forums/viewtopic.php?t=81080>
 * _power - How long does the RPi last on a battery?_, Raspberry Pi Stack Exchange <https://raspberrypi.stackexchange.com/questions/19812/how-long-does-the-rpi-last-on-a-battery>
 
-## _**Web part:**_
+## Web part
 
 * _Python v3.7 documentation_, Python Software Foundation, <https://docs.python.org/3.7/>
 * _Flask documentation_, <https://flask.palletsprojects.com/en/1.1.x/>
@@ -33,12 +33,12 @@
 * _A new security header: Feature Policy_, written by Scott Helme on 16th of July 2018, <https://scotthelme.co.uk/a-new-security-header-feature-policy/>
 * _NGINX documentation_, <https://docs.nginx.com/>
 
-## _**Database part:**_
+## Database part
 
 * _MariaDB documentation_, <https://mariadb.com/kb/en/documentation/>
 * _SQLite documentation_, <https://sqlite.org/docs.html>
 
-## _**API part:**_
+## API part
 
 * _Adoptez les API REST pour vos projets web_, Openclassrooms, <https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web>
 * _ChartJS_, ChartJS, <https://www.chartjs.org/>
@@ -46,7 +46,7 @@
 * _Agile UI Documentation_, <https://agile-ui.readthedocs.io/en/latest/>
 * _ATK Data - Data Access Framework for high-latency databases (Cloud SQL/NoSQL)_, repository GitHub belonging to ATK4, <https://github.com/atk4/data/>
 
-## _**Other sources:**_
+## Other sources
 
 * _docker-compose_, Docker, <https://docs.docker.com/compose/>
 * _Use volumes_, Docker, <https://docs.docker.com/storage/volumes/>
